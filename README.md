@@ -38,8 +38,6 @@
 ---
 
 ## 🛠️ Languages & Tools
-
-<div align="center">
   
 ### ☁️ Cloud Platforms
 
@@ -85,7 +83,6 @@
 
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 
-</div>
 ---
 
 ## 📈 GitHub Stats
