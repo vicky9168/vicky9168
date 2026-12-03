@@ -37,12 +37,8 @@
 
 ### ☁️ Cloud Platforms
 
-```{=html}
-<p align="left">
 ```
-`<img src="https://skillicons.dev/icons?i=aws,azure,gcp" alt="AWS, Azure, Google Cloud" />`{=html}
-```{=html}
-</p>
+![Cloud](https://skillicons.dev/icons?i=aws,azure,gcp&perline=10)
 ```
 ### 🔧 DevOps, Version Control & CI/CD
 
