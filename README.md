@@ -39,6 +39,8 @@
 
 ## 🛠️ Languages & Tools
 
+<div align="center">
+  
 ### ☁️ Cloud Platforms
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
@@ -83,6 +85,7 @@
 
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 
+</div>
 ---
 
 ## 📈 GitHub Stats
